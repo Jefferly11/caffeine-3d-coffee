@@ -1,0 +1,3943 @@
+[
+  {
+    "command": "variable.createCollection",
+    "params": {
+      "name": "Caffeine Tokens"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Caffeine Tokens",
+      "name": "color/espresso",
+      "type": "color",
+      "value": "#1B0F06"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Caffeine Tokens",
+      "name": "color/cream",
+      "type": "color",
+      "value": "#EFE2CB"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Caffeine Tokens",
+      "name": "color/caramel",
+      "type": "color",
+      "value": "#D8AD83"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Caffeine Tokens",
+      "name": "color/sand",
+      "type": "color",
+      "value": "#C9B199"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Caffeine Tokens",
+      "name": "color/milk",
+      "type": "color",
+      "value": "#FBF6EE"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Caffeine Tokens",
+      "name": "color/milk-muted",
+      "type": "color",
+      "value": "#DACBB7"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Caffeine Tokens",
+      "name": "color/ink",
+      "type": "color",
+      "value": "#160C05"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Caffeine Tokens",
+      "name": "color/accent-gold",
+      "type": "color",
+      "value": "#E0A83C"
+    }
+  },
+  {
+    "command": "page.rename",
+    "params": {
+      "name": "Desktop 1440"
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "name": "Caffeine Desktop (1440)",
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 4680,
+      "props": {
+        "fills": [
+          "#1B0F06"
+        ]
+      },
+      "children": [
+        {
+          "type": "rectangle",
+          "name": "Hero Background",
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 840,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Watermark 1",
+          "x": 700,
+          "y": 145,
+          "text": "Caffeine",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 136,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 0.06,
+            "textAutoResize": "height"
+          },
+          "width": 700
+        },
+        {
+          "type": "text",
+          "name": "Watermark 2",
+          "x": 700,
+          "y": 290,
+          "text": "Caffeine",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 136,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 0.06,
+            "textAutoResize": "height"
+          },
+          "width": 700
+        },
+        {
+          "type": "text",
+          "name": "Watermark 3",
+          "x": 700,
+          "y": 435,
+          "text": "Caffeine",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 136,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 0.06,
+            "textAutoResize": "height"
+          },
+          "width": 700
+        },
+        {
+          "type": "rectangle",
+          "name": "Navbar Frame",
+          "x": 110,
+          "y": 32,
+          "width": 1220,
+          "height": 64,
+          "props": {
+            "fills": [
+              "#140A03"
+            ],
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Brand Wordmark",
+          "x": 142,
+          "y": 46,
+          "text": "Caffeine",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 26,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Nav Home",
+          "x": 500,
+          "y": 54,
+          "text": "Home",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Nav Menu",
+          "x": 610,
+          "y": 54,
+          "text": "Menu",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Nav About",
+          "x": 715,
+          "y": 54,
+          "text": "About Us",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Nav Roast Notes",
+          "x": 845,
+          "y": 54,
+          "text": "Roast Notes",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Nav Bag",
+          "x": 1185,
+          "y": 54,
+          "text": "Bag (0)",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Nav Divider",
+          "x": 1262,
+          "y": 52,
+          "width": 1,
+          "height": 22,
+          "props": {
+            "fills": [
+              "#6E5A49"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Nav Search",
+          "x": 1276,
+          "y": 54,
+          "text": "Search",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Hero Title",
+          "x": 110,
+          "y": 195,
+          "text": "Discover The\nArt Of Perfect\nCoffee",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 72,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0,
+            "lineHeight": 78,
+            "textAutoResize": "height"
+          },
+          "width": 600
+        },
+        {
+          "type": "text",
+          "name": "Hero Subtitle",
+          "x": 110,
+          "y": 456,
+          "text": "Rich small-batch espresso, silky milk pours, and chilled seasonal blends. Rotate the 3D cup to inspect each roast finish before ordering from our house bar.",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 18,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0,
+            "lineHeight": 29,
+            "textAutoResize": "height"
+          },
+          "width": 500
+        },
+        {
+          "type": "rectangle",
+          "name": "Hero CTA Primary",
+          "x": 110,
+          "y": 578,
+          "width": 198,
+          "height": 52,
+          "props": {
+            "fills": [
+              "#FBF6EE"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Hero CTA Label",
+          "x": 110,
+          "y": 594,
+          "text": "Order Coffee  \u2192",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 16,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 198
+        },
+        {
+          "type": "rectangle",
+          "name": "Hero CTA Secondary",
+          "x": 324,
+          "y": 578,
+          "width": 188,
+          "height": 52,
+          "props": {
+            "fills": [],
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Hero Secondary Label",
+          "x": 324,
+          "y": 594,
+          "text": "View Brew Guide",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 16,
+            "fontWeight": 500,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 188
+        },
+        {
+          "type": "rectangle",
+          "name": "Metrics Hairline",
+          "x": 110,
+          "y": 676,
+          "width": 460,
+          "height": 1,
+          "props": {
+            "fills": [
+              "#6E5A49"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Metric 1 Value",
+          "x": 110,
+          "y": 700,
+          "text": "6",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 32,
+            "fontWeight": 600,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Metric 1 Label",
+          "x": 110,
+          "y": 744,
+          "text": "House Drinks",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Metric 2 Value",
+          "x": 270,
+          "y": 700,
+          "text": "3",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 32,
+            "fontWeight": 600,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Metric 2 Label",
+          "x": 270,
+          "y": 744,
+          "text": "Single Origins",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Metric 3 Value",
+          "x": 425,
+          "y": 700,
+          "text": "Hot & Iced",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 30,
+            "fontWeight": 600,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Metric 3 Label",
+          "x": 425,
+          "y": 744,
+          "text": "3D Cup Views",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "3D Cup Viewport Frame",
+          "x": 755,
+          "y": 140,
+          "width": 575,
+          "height": 480,
+          "props": {
+            "fills": [],
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "3D Controls Bar",
+          "x": 755,
+          "y": 628,
+          "width": 575,
+          "height": 142,
+          "props": {
+            "fills": [
+              "#140A03"
+            ],
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Cup Tab Active",
+          "x": 775,
+          "y": 646,
+          "width": 128,
+          "height": 44,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Cup Tab Label 1",
+          "x": 775,
+          "y": 659,
+          "text": "Cappuccino",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 128
+        },
+        {
+          "type": "rectangle",
+          "name": "Cup Tab 2",
+          "x": 911,
+          "y": 646,
+          "width": 128,
+          "height": 44,
+          "props": {
+            "fills": [],
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Cup Tab Label 2",
+          "x": 911,
+          "y": 659,
+          "text": "Espresso",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 128
+        },
+        {
+          "type": "rectangle",
+          "name": "Cup Tab 3",
+          "x": 1047,
+          "y": 646,
+          "width": 128,
+          "height": 44,
+          "props": {
+            "fills": [],
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Cup Tab Label 3",
+          "x": 1047,
+          "y": 659,
+          "text": "Americano",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 128
+        },
+        {
+          "type": "rectangle",
+          "name": "Cup Tab 4",
+          "x": 1183,
+          "y": 646,
+          "width": 128,
+          "height": 44,
+          "props": {
+            "fills": [],
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Cup Tab Label 4",
+          "x": 1183,
+          "y": 659,
+          "text": "Iced Latte",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 128
+        },
+        {
+          "type": "text",
+          "name": "Glaze Label",
+          "x": 775,
+          "y": 709,
+          "text": "Glaze:",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "ellipse",
+          "name": "Glaze Swatch Cream",
+          "x": 830,
+          "y": 704,
+          "width": 28,
+          "height": 28,
+          "props": {
+            "fills": [
+              "#F4EDE1"
+            ],
+            "opacity": 1.0,
+            "strokes": [
+              "#E0A83C"
+            ],
+            "strokeWeight": 2
+          }
+        },
+        {
+          "type": "ellipse",
+          "name": "Glaze Swatch Espresso",
+          "x": 868,
+          "y": 704,
+          "width": 28,
+          "height": 28,
+          "props": {
+            "fills": [
+              "#26170E"
+            ],
+            "opacity": 1.0,
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "ellipse",
+          "name": "Glaze Swatch Sandstone",
+          "x": 906,
+          "y": 704,
+          "width": 28,
+          "height": 28,
+          "props": {
+            "fills": [
+              "#C7AE94"
+            ],
+            "opacity": 1.0,
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "3D Caption",
+          "x": 775,
+          "y": 740,
+          "text": "Velvet microfoam & tulip pour. Drag to orbit 360\u00b0, scroll to zoom.",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 13,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 535
+        },
+        {
+          "type": "rectangle",
+          "name": "Stories Background",
+          "x": 0,
+          "y": 840,
+          "width": 1440,
+          "height": 1080,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ]
+          }
+        },
+        {
+          "type": "ellipse",
+          "name": "Bean Motif Left",
+          "x": -140,
+          "y": 900,
+          "width": 520,
+          "height": 320,
+          "props": {
+            "fills": [
+              "#D9C7AA"
+            ],
+            "opacity": 0.35
+          }
+        },
+        {
+          "type": "ellipse",
+          "name": "Bean Motif Right",
+          "x": 1060,
+          "y": 1520,
+          "width": 560,
+          "height": 340,
+          "props": {
+            "fills": [
+              "#D9C7AA"
+            ],
+            "opacity": 0.35
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Story 1 Accent Outline",
+          "x": 108,
+          "y": 956,
+          "width": 540,
+          "height": 405,
+          "props": {
+            "fills": [],
+            "strokes": [
+              "#160C05"
+            ],
+            "strokeWeight": 1.5,
+            "rotation": -5
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Story 1 Image Holder",
+          "x": 124,
+          "y": 972,
+          "width": 540,
+          "height": 405,
+          "props": {
+            "fills": [
+              "#C9B199"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Story 1 Heading",
+          "x": 760,
+          "y": 1048,
+          "text": "Coffee Heaven",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 52,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 520
+        },
+        {
+          "type": "text",
+          "name": "Story 1 Body",
+          "x": 760,
+          "y": 1132,
+          "text": "We pull every shot from freshly rested lots roasted in small drums each week. Balanced extraction brings forward milk chocolate sweetness and toasted nut aroma without harsh bitterness.",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 17,
+            "fontWeight": 400,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0,
+            "lineHeight": 29,
+            "textAutoResize": "height"
+          },
+          "width": 480
+        },
+        {
+          "type": "rectangle",
+          "name": "Story 1 CTA",
+          "x": 760,
+          "y": 1265,
+          "width": 210,
+          "height": 52,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Story 1 CTA Label",
+          "x": 760,
+          "y": 1281,
+          "text": "See House Menu  \u2192",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 16,
+            "fontWeight": 500,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 210
+        },
+        {
+          "type": "text",
+          "name": "Story 2 Heading",
+          "x": 124,
+          "y": 1522,
+          "text": "Barista's Pour",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 52,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 520
+        },
+        {
+          "type": "text",
+          "name": "Story 2 Body",
+          "x": 124,
+          "y": 1606,
+          "text": "Texture decides how a coffee feels on the palate. Steamed milk is stretched silky around sixty degrees for warm cups, while chilled drinks pour espresso straight over dense crystal ice.",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 17,
+            "fontWeight": 400,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0,
+            "lineHeight": 29,
+            "textAutoResize": "height"
+          },
+          "width": 480
+        },
+        {
+          "type": "rectangle",
+          "name": "Story 2 CTA",
+          "x": 124,
+          "y": 1739,
+          "width": 214,
+          "height": 52,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Story 2 CTA Label",
+          "x": 124,
+          "y": 1755,
+          "text": "Read Brew Ratios  \u2192",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 16,
+            "fontWeight": 500,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 214
+        },
+        {
+          "type": "rectangle",
+          "name": "Story 2 Accent Outline",
+          "x": 770,
+          "y": 1440,
+          "width": 540,
+          "height": 405,
+          "props": {
+            "fills": [],
+            "strokes": [
+              "#160C05"
+            ],
+            "strokeWeight": 1.5,
+            "rotation": 5
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Story 2 Image Holder",
+          "x": 754,
+          "y": 1456,
+          "width": 540,
+          "height": 405,
+          "props": {
+            "fills": [
+              "#C9B199"
+            ]
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Menu Background",
+          "x": 0,
+          "y": 1920,
+          "width": 1440,
+          "height": 940,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Menu Heading",
+          "x": 320,
+          "y": 2005,
+          "text": "Best Selling Item",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 52,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 800
+        },
+        {
+          "type": "text",
+          "name": "Menu Subtitle",
+          "x": 380,
+          "y": 2082,
+          "text": "Select a drink category below, inspect tasting notes or 3D previews, and add your preferred cup size directly to the pickup bag.",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 17,
+            "fontWeight": 400,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "lineHeight": 27,
+            "textAutoResize": "height"
+          },
+          "width": 680
+        },
+        {
+          "type": "text",
+          "name": "Tab All",
+          "x": 495,
+          "y": 2170,
+          "text": "All",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 17,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Tab Active Underline",
+          "x": 490,
+          "y": 2201,
+          "width": 34,
+          "height": 2.5,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Tab Black",
+          "x": 575,
+          "y": 2170,
+          "text": "Black",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 17,
+            "fontWeight": 400,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Tab Espresso",
+          "x": 665,
+          "y": 2170,
+          "text": "Espresso",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 17,
+            "fontWeight": 400,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Tab Latte",
+          "x": 785,
+          "y": 2170,
+          "text": "Latte",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 17,
+            "fontWeight": 400,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Tab Iced",
+          "x": 875,
+          "y": 2170,
+          "text": "Iced",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 17,
+            "fontWeight": 400,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Tabs Baseline",
+          "x": 420,
+          "y": 2203,
+          "width": 600,
+          "height": 1,
+          "props": {
+            "fills": [
+              "#5C4330"
+            ]
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Menu Arrow Prev",
+          "x": 628,
+          "y": 2762,
+          "width": 48,
+          "height": 48,
+          "props": {
+            "fills": [
+              "#C9B199"
+            ],
+            "strokes": [
+              "#160C05"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Menu Arrow Prev Text",
+          "x": 628,
+          "y": 2773,
+          "text": "\u2190",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 18,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 48
+        },
+        {
+          "type": "text",
+          "name": "Menu Page Indicator",
+          "x": 686,
+          "y": 2775,
+          "text": "1 / 2",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 68
+        },
+        {
+          "type": "rectangle",
+          "name": "Menu Arrow Next",
+          "x": 764,
+          "y": 2762,
+          "width": 48,
+          "height": 48,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Menu Arrow Next Text",
+          "x": 764,
+          "y": 2773,
+          "text": "\u2192",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 18,
+            "fontWeight": 600,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 48
+        },
+        {
+          "type": "rectangle",
+          "name": "Roast Notes Background",
+          "x": 0,
+          "y": 2860,
+          "width": 1440,
+          "height": 700,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ]
+          }
+        },
+        {
+          "type": "ellipse",
+          "name": "Bean Motif Center",
+          "x": 400,
+          "y": 3360,
+          "width": 640,
+          "height": 310,
+          "props": {
+            "fills": [
+              "#D9C7AA"
+            ],
+            "opacity": 0.32
+          }
+        },
+        {
+          "type": "text",
+          "name": "Roast Notes Heading",
+          "x": 320,
+          "y": 2945,
+          "text": "Roast & Origin Notes",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 50,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 800
+        },
+        {
+          "type": "rectangle",
+          "name": "Roast Prev",
+          "x": 226,
+          "y": 3235,
+          "width": 48,
+          "height": 48,
+          "props": {
+            "fills": [
+              "#C9B199"
+            ],
+            "strokes": [
+              "#160C05"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Roast Prev Text",
+          "x": 226,
+          "y": 3246,
+          "text": "\u2190",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 18,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 48
+        },
+        {
+          "type": "rectangle",
+          "name": "Roast Next",
+          "x": 1166,
+          "y": 3235,
+          "width": 48,
+          "height": 48,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Roast Next Text",
+          "x": 1166,
+          "y": 3246,
+          "text": "\u2192",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 18,
+            "fontWeight": 600,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 48
+        },
+        {
+          "type": "rectangle",
+          "name": "Roast Note Card",
+          "x": 320,
+          "y": 3090,
+          "width": 800,
+          "height": 335,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "ellipse",
+          "name": "Roast Emblem Circle",
+          "x": 678,
+          "y": 3048,
+          "width": 84,
+          "height": 84,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ],
+            "opacity": 1.0,
+            "strokes": [
+              "#FBF6EE"
+            ],
+            "strokeWeight": 4
+          }
+        },
+        {
+          "type": "text",
+          "name": "Roast Emblem Code",
+          "x": 678,
+          "y": 3072,
+          "text": "GH",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 26,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 84
+        },
+        {
+          "type": "text",
+          "name": "Roast Quote",
+          "x": 385,
+          "y": 3176,
+          "text": "\"Sweet cedar aroma settles into dark cocoa and candied orange peel as the cup cools from first sip to finish.\"",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 21,
+            "fontWeight": 400,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "lineHeight": 34,
+            "textAutoResize": "height"
+          },
+          "width": 670
+        },
+        {
+          "type": "text",
+          "name": "Roast Specs",
+          "x": 385,
+          "y": 3272,
+          "text": "Wet-hulled   \u00b7   Medium roast   \u00b7   1,450 masl",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "fills": [
+              "#D8AD83"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 670
+        },
+        {
+          "type": "text",
+          "name": "Roast Title",
+          "x": 385,
+          "y": 3318,
+          "text": "Gayo Highlands",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 670
+        },
+        {
+          "type": "text",
+          "name": "Roast Origin",
+          "x": 385,
+          "y": 3360,
+          "text": "Aceh, Sumatra",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 670
+        },
+        {
+          "type": "rectangle",
+          "name": "Newsletter Background",
+          "x": 0,
+          "y": 3560,
+          "width": 1440,
+          "height": 340,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Newsletter Title",
+          "x": 110,
+          "y": 3672,
+          "text": "Stay Up To Date On\nNew Roasts And Releases.",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 44,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0,
+            "lineHeight": 54,
+            "textAutoResize": "height"
+          },
+          "width": 580
+        },
+        {
+          "type": "text",
+          "name": "Newsletter Copy",
+          "x": 820,
+          "y": 3656,
+          "text": "Join the seasonal release list for small-batch harvest drops and weekend cuppings.",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0,
+            "lineHeight": 26,
+            "textAutoResize": "height"
+          },
+          "width": 480
+        },
+        {
+          "type": "rectangle",
+          "name": "Newsletter Input",
+          "x": 820,
+          "y": 3732,
+          "width": 442,
+          "height": 54,
+          "props": {
+            "fills": [
+              "#C9B199"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Newsletter Placeholder",
+          "x": 840,
+          "y": 3748,
+          "text": "Enter Your Email Address",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Newsletter Submit",
+          "x": 1262,
+          "y": 3732,
+          "width": 62,
+          "height": 54,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Newsletter Arrow",
+          "x": 1262,
+          "y": 3745,
+          "text": "\u2192",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 20,
+            "fontWeight": 600,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 62
+        },
+        {
+          "type": "rectangle",
+          "name": "Footer Background",
+          "x": 0,
+          "y": 3900,
+          "width": 1440,
+          "height": 780,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Footer Outer Frame",
+          "x": 110,
+          "y": 3900,
+          "width": 1220,
+          "height": 680,
+          "props": {
+            "fills": [],
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Footer Divider 1",
+          "x": 516,
+          "y": 3900,
+          "width": 1,
+          "height": 680,
+          "props": {
+            "fills": [
+              "#6E5A49"
+            ]
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Footer Divider 2",
+          "x": 923,
+          "y": 3900,
+          "width": 1,
+          "height": 680,
+          "props": {
+            "fills": [
+              "#6E5A49"
+            ]
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Footer Bottom Divider",
+          "x": 0,
+          "y": 4580,
+          "width": 1440,
+          "height": 1,
+          "props": {
+            "fills": [
+              "#6E5A49"
+            ]
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Footer Brand Box",
+          "x": 154,
+          "y": 3972,
+          "width": 318,
+          "height": 120,
+          "props": {
+            "fills": [
+              "#C9B199"
+            ],
+            "strokes": [
+              "#FBF6EE"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Footer Brand Wordmark",
+          "x": 154,
+          "y": 4005,
+          "text": "Caffeine",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 44,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 318
+        },
+        {
+          "type": "text",
+          "name": "Footer Tagline",
+          "x": 154,
+          "y": 4130,
+          "text": "Small-batch coffee crafted with care, paired with an interactive 3D cup studio.",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0,
+            "lineHeight": 27,
+            "textAutoResize": "height"
+          },
+          "width": 310
+        },
+        {
+          "type": "text",
+          "name": "Footer Contact Heading",
+          "x": 564,
+          "y": 3972,
+          "text": "Contact Us",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 26,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Footer Email",
+          "x": 564,
+          "y": 4032,
+          "text": "Email: hello@caffeine-studio.example",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Footer Phone",
+          "x": 564,
+          "y": 4072,
+          "text": "Phone: [CAFE PHONE]",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Footer Hours",
+          "x": 564,
+          "y": 4112,
+          "text": "Bar Hours: [OPENING HOURS]",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Footer Address",
+          "x": 564,
+          "y": 4152,
+          "text": "Address: [STREET ADDRESS, CITY]",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Footer Roast Banner",
+          "x": 972,
+          "y": 3972,
+          "width": 310,
+          "height": 175,
+          "props": {
+            "fills": [
+              "#140A03"
+            ],
+            "strokes": [
+              "#EFE2CB"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "ellipse",
+          "name": "Footer Play Button",
+          "x": 1103,
+          "y": 4035,
+          "width": 48,
+          "height": 48,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ],
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Footer Play Glyph",
+          "x": 1105,
+          "y": 4046,
+          "text": "\u25b6",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 16,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 48
+        },
+        {
+          "type": "text",
+          "name": "Footer Follow Heading",
+          "x": 972,
+          "y": 4185,
+          "text": "Follow Us",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 22,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "ellipse",
+          "name": "Social P",
+          "x": 972,
+          "y": 4235,
+          "width": 44,
+          "height": 44,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ],
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Social P Glyph",
+          "x": 972,
+          "y": 4247,
+          "text": "P",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 15,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 44
+        },
+        {
+          "type": "ellipse",
+          "name": "Social IG",
+          "x": 1028,
+          "y": 4235,
+          "width": 44,
+          "height": 44,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ],
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Social IG Glyph",
+          "x": 1028,
+          "y": 4248,
+          "text": "IG",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 13,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 44
+        },
+        {
+          "type": "ellipse",
+          "name": "Social X",
+          "x": 1084,
+          "y": 4235,
+          "width": 44,
+          "height": 44,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ],
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Social X Glyph",
+          "x": 1084,
+          "y": 4248,
+          "text": "X",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 44
+        },
+        {
+          "type": "ellipse",
+          "name": "Social F",
+          "x": 1140,
+          "y": 4235,
+          "width": 44,
+          "height": 44,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ],
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Social F Glyph",
+          "x": 1140,
+          "y": 4247,
+          "text": "f",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 16,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 44
+        },
+        {
+          "type": "text",
+          "name": "Copyright Bar",
+          "x": 0,
+          "y": 4618,
+          "text": "Caffeine Coffee Studio \u00b7 Interactive 3D storefront prototype",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 1440
+        },
+        {
+          "type": "rectangle",
+          "name": "Card Cappuccino",
+          "x": 110,
+          "y": 2248,
+          "width": 384,
+          "height": 476,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Card Top Cappuccino",
+          "x": 110,
+          "y": 2248,
+          "width": 384,
+          "height": 195,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Card Photo Frame Cappuccino",
+          "x": 132,
+          "y": 2270,
+          "width": 340,
+          "height": 290,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ],
+            "strokes": [
+              "#EFE2CB"
+            ],
+            "strokeWeight": 4
+          }
+        },
+        {
+          "type": "text",
+          "name": "Card Title Cappuccino",
+          "x": 110,
+          "y": 2576,
+          "text": "Cappuccino",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 26,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 384
+        },
+        {
+          "type": "text",
+          "name": "Card Meta Cappuccino",
+          "x": 110,
+          "y": 2615,
+          "text": "Medium roast \u00b7 210 ml",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 384
+        },
+        {
+          "type": "text",
+          "name": "Card Price Cappuccino",
+          "x": 110,
+          "y": 2642,
+          "text": "$4.75",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 16,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 384
+        },
+        {
+          "type": "rectangle",
+          "name": "Card CTA Cappuccino",
+          "x": 110,
+          "y": 2676,
+          "width": 384,
+          "height": 48,
+          "props": {
+            "fills": [
+              "#C9B199"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Card CTA Label Cappuccino",
+          "x": 110,
+          "y": 2690,
+          "text": "Order Now",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 384
+        },
+        {
+          "type": "rectangle",
+          "name": "Card Americano",
+          "x": 528,
+          "y": 2248,
+          "width": 384,
+          "height": 476,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Card Top Americano",
+          "x": 528,
+          "y": 2248,
+          "width": 384,
+          "height": 195,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Card Photo Frame Americano",
+          "x": 550,
+          "y": 2270,
+          "width": 340,
+          "height": 290,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ],
+            "strokes": [
+              "#EFE2CB"
+            ],
+            "strokeWeight": 4
+          }
+        },
+        {
+          "type": "text",
+          "name": "Card Title Americano",
+          "x": 528,
+          "y": 2576,
+          "text": "Americano",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 26,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 384
+        },
+        {
+          "type": "text",
+          "name": "Card Meta Americano",
+          "x": 528,
+          "y": 2615,
+          "text": "Medium roast \u00b7 280 ml",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 384
+        },
+        {
+          "type": "text",
+          "name": "Card Price Americano",
+          "x": 528,
+          "y": 2642,
+          "text": "$3.90",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 16,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 384
+        },
+        {
+          "type": "rectangle",
+          "name": "Card CTA Americano",
+          "x": 528,
+          "y": 2676,
+          "width": 384,
+          "height": 48,
+          "props": {
+            "fills": [
+              "#C9B199"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Card CTA Label Americano",
+          "x": 528,
+          "y": 2690,
+          "text": "Order Now",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 384
+        },
+        {
+          "type": "rectangle",
+          "name": "Card Espresso",
+          "x": 946,
+          "y": 2248,
+          "width": 384,
+          "height": 476,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Card Top Espresso",
+          "x": 946,
+          "y": 2248,
+          "width": 384,
+          "height": 195,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Card Photo Frame Espresso",
+          "x": 968,
+          "y": 2270,
+          "width": 340,
+          "height": 290,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ],
+            "strokes": [
+              "#EFE2CB"
+            ],
+            "strokeWeight": 4
+          }
+        },
+        {
+          "type": "text",
+          "name": "Card Title Espresso",
+          "x": 946,
+          "y": 2576,
+          "text": "Espresso",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 26,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 384
+        },
+        {
+          "type": "text",
+          "name": "Card Meta Espresso",
+          "x": 946,
+          "y": 2615,
+          "text": "Dark roast \u00b7 60 ml",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 384
+        },
+        {
+          "type": "text",
+          "name": "Card Price Espresso",
+          "x": 946,
+          "y": 2642,
+          "text": "$3.50",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 16,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 384
+        },
+        {
+          "type": "rectangle",
+          "name": "Card CTA Espresso",
+          "x": 946,
+          "y": 2676,
+          "width": 384,
+          "height": 48,
+          "props": {
+            "fills": [
+              "#C9B199"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Card CTA Label Espresso",
+          "x": 946,
+          "y": 2690,
+          "text": "Order Now",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 384
+        }
+      ]
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\drink-cappuccino.jpg",
+      "x": 763,
+      "y": 148,
+      "width": 559,
+      "height": 464,
+      "mode": "fit",
+      "name": "Hero 3D Cup Visual"
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\story-pour.jpg",
+      "x": 124,
+      "y": 972,
+      "width": 540,
+      "height": 405,
+      "mode": "fill",
+      "name": "Photo: Coffee Heaven"
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\story-table.jpg",
+      "x": 754,
+      "y": 1456,
+      "width": 540,
+      "height": 405,
+      "mode": "fill",
+      "name": "Photo: Barista Pour"
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\drink-cappuccino.jpg",
+      "x": 136,
+      "y": 2274,
+      "width": 332,
+      "height": 282,
+      "mode": "fill",
+      "name": "Photo: Cappuccino"
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\drink-americano.jpg",
+      "x": 554,
+      "y": 2274,
+      "width": 332,
+      "height": 282,
+      "mode": "fill",
+      "name": "Photo: Americano"
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\drink-espresso.jpg",
+      "x": 972,
+      "y": 2274,
+      "width": 332,
+      "height": 282,
+      "mode": "fill",
+      "name": "Photo: Espresso"
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\roast-banner.jpg",
+      "x": 972,
+      "y": 3972,
+      "width": 310,
+      "height": 175,
+      "mode": "fill",
+      "name": "Photo: Roast Banner"
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "ellipse",
+      "name": "Footer Play Badge Overlay",
+      "x": 1103,
+      "y": 4035,
+      "width": 48,
+      "height": 48,
+      "props": {
+        "fills": [
+          "#EFE2CB"
+        ]
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "name": "Footer Play Icon Overlay",
+      "x": 1105,
+      "y": 4047,
+      "width": 48,
+      "text": "\u25b6",
+      "props": {
+        "fontFamily": "Source Serif 4",
+        "fontSize": 16,
+        "fontWeight": 700,
+        "fills": [
+          "#160C05"
+        ],
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "page.add",
+    "params": {
+      "name": "Mobile 390"
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "name": "Caffeine Mobile (390)",
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 1520,
+      "props": {
+        "fills": [
+          "#1B0F06"
+        ]
+      },
+      "children": [
+        {
+          "type": "rectangle",
+          "name": "Mob Hero BG",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 960,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Mob Navbar",
+          "x": 20,
+          "y": 18,
+          "width": 350,
+          "height": 56,
+          "props": {
+            "fills": [
+              "#140A03"
+            ],
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Mob Brand",
+          "x": 36,
+          "y": 32,
+          "text": "Caffeine",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 22,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Mob Nav Actions",
+          "x": 268,
+          "y": 36,
+          "text": "Bag  \u00b7  Menu",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Mob H1",
+          "x": 24,
+          "y": 108,
+          "text": "Discover The\nArt Of Perfect\nCoffee",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 44,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "lineHeight": 48,
+            "textAutoResize": "height"
+          },
+          "width": 342
+        },
+        {
+          "type": "text",
+          "name": "Mob Subtitle",
+          "x": 24,
+          "y": 274,
+          "text": "Small-batch espresso, silky milk pours, and an interactive 3D cup preview.",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "width": 342
+        },
+        {
+          "type": "rectangle",
+          "name": "Mob Hero CTA",
+          "x": 95,
+          "y": 344,
+          "width": 200,
+          "height": 48,
+          "props": {
+            "fills": [
+              "#FBF6EE"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Mob CTA Label",
+          "x": 95,
+          "y": 359,
+          "text": "Order Coffee \u2192",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 200
+        },
+        {
+          "type": "rectangle",
+          "name": "Mob 3D Viewport",
+          "x": 24,
+          "y": 424,
+          "width": 342,
+          "height": 300,
+          "props": {
+            "fills": [
+              "#140A03"
+            ],
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Mob 3D Controls",
+          "x": 24,
+          "y": 734,
+          "width": 342,
+          "height": 100,
+          "props": {
+            "fills": [
+              "#140A03"
+            ],
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Mob Tab 1",
+          "x": 38,
+          "y": 748,
+          "width": 152,
+          "height": 36,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Mob Tab 1 Text",
+          "x": 38,
+          "y": 758,
+          "text": "Cappuccino",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 13,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 152
+        },
+        {
+          "type": "rectangle",
+          "name": "Mob Tab 2",
+          "x": 200,
+          "y": 748,
+          "width": 152,
+          "height": 36,
+          "props": {
+            "fills": [],
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Mob Tab 2 Text",
+          "x": 200,
+          "y": 758,
+          "text": "Espresso",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 13,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 152
+        },
+        {
+          "type": "rectangle",
+          "name": "Mob Tab 3",
+          "x": 38,
+          "y": 792,
+          "width": 152,
+          "height": 36,
+          "props": {
+            "fills": [],
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Mob Tab 3 Text",
+          "x": 38,
+          "y": 802,
+          "text": "Americano",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 13,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 152
+        },
+        {
+          "type": "rectangle",
+          "name": "Mob Tab 4",
+          "x": 200,
+          "y": 792,
+          "width": 152,
+          "height": 36,
+          "props": {
+            "fills": [],
+            "strokes": [
+              "#6E5A49"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Mob Tab 4 Text",
+          "x": 200,
+          "y": 802,
+          "text": "Iced Latte",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 13,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 152
+        },
+        {
+          "type": "text",
+          "name": "Mob Metric 1",
+          "x": 24,
+          "y": 864,
+          "text": "6\nDrinks",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 18,
+            "fontWeight": 600,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "width": 104
+        },
+        {
+          "type": "text",
+          "name": "Mob Metric 2",
+          "x": 143,
+          "y": 864,
+          "text": "3\nOrigins",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 18,
+            "fontWeight": 600,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "width": 104
+        },
+        {
+          "type": "text",
+          "name": "Mob Metric 3",
+          "x": 262,
+          "y": 864,
+          "text": "Hot & Iced\n3D Cup",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 16,
+            "fontWeight": 600,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "width": 104
+        },
+        {
+          "type": "rectangle",
+          "name": "Mob Menu Band",
+          "x": 0,
+          "y": 960,
+          "width": 390,
+          "height": 560,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Mob Menu Heading",
+          "x": 24,
+          "y": 998,
+          "text": "Best Selling Item",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 32,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 342
+        },
+        {
+          "type": "rectangle",
+          "name": "Mob Product Card",
+          "x": 24,
+          "y": 1068,
+          "width": 342,
+          "height": 408,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Mob Card Top",
+          "x": 24,
+          "y": 1068,
+          "width": 342,
+          "height": 155,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Mob Card Photo Frame",
+          "x": 48,
+          "y": 1090,
+          "width": 294,
+          "height": 240,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Mob Card Title",
+          "x": 24,
+          "y": 1348,
+          "text": "Cappuccino",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 22,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 342
+        },
+        {
+          "type": "text",
+          "name": "Mob Card Price",
+          "x": 24,
+          "y": 1384,
+          "text": "Medium roast \u00b7 $4.75",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 342
+        },
+        {
+          "type": "rectangle",
+          "name": "Mob Order Bar",
+          "x": 24,
+          "y": 1428,
+          "width": 342,
+          "height": 48,
+          "props": {
+            "fills": [
+              "#C9B199"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Mob Order Bar Text",
+          "x": 24,
+          "y": 1443,
+          "text": "Order Now",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 342
+        }
+      ]
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\drink-cappuccino.jpg",
+      "x": 32,
+      "y": 432,
+      "width": 326,
+      "height": 284,
+      "mode": "fit",
+      "name": "Mob Hero 3D Visual"
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\drink-cappuccino.jpg",
+      "x": 52,
+      "y": 1094,
+      "width": 286,
+      "height": 232,
+      "mode": "fill",
+      "name": "Mob Product Photo"
+    }
+  },
+  {
+    "command": "page.add",
+    "params": {
+      "name": "Tokens & System"
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "name": "Design System Sheet",
+      "x": 0,
+      "y": 0,
+      "width": 1300,
+      "height": 980,
+      "props": {
+        "fills": [
+          "#EFE2CB"
+        ]
+      },
+      "children": [
+        {
+          "type": "text",
+          "name": "Sheet Heading",
+          "x": 64,
+          "y": 56,
+          "text": "Caffeine: Design System & Tokens",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 42,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Sheet Sub",
+          "x": 64,
+          "y": 114,
+          "text": "Editorial specialty coffee palette verified to WCAG AA+ contrast ratios.",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 17,
+            "fontWeight": 400,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Section Palette",
+          "x": 64,
+          "y": 176,
+          "text": "Color Palette",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 22,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Swatch Espresso",
+          "x": 64,
+          "y": 222,
+          "width": 148,
+          "height": 128,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Name Espresso",
+          "x": 64,
+          "y": 362,
+          "text": "Espresso",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 15,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Hex Espresso",
+          "x": 64,
+          "y": 386,
+          "text": "#1B0F06",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 13,
+            "fontWeight": 600,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Contrast Espresso",
+          "x": 64,
+          "y": 406,
+          "text": "17.47:1 w/ Milk",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 12,
+            "fontWeight": 400,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Swatch Cream",
+          "x": 232,
+          "y": 222,
+          "width": 148,
+          "height": 128,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Name Cream",
+          "x": 232,
+          "y": 362,
+          "text": "Cream",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 15,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Hex Cream",
+          "x": 232,
+          "y": 386,
+          "text": "#EFE2CB",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 13,
+            "fontWeight": 600,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Contrast Cream",
+          "x": 232,
+          "y": 406,
+          "text": "15.07:1 w/ Ink",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 12,
+            "fontWeight": 400,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Swatch Caramel",
+          "x": 400,
+          "y": 222,
+          "width": 148,
+          "height": 128,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Name Caramel",
+          "x": 400,
+          "y": 362,
+          "text": "Caramel",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 15,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Hex Caramel",
+          "x": 400,
+          "y": 386,
+          "text": "#D8AD83",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 13,
+            "fontWeight": 600,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Contrast Caramel",
+          "x": 400,
+          "y": 406,
+          "text": "9.39:1 w/ Ink",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 12,
+            "fontWeight": 400,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Swatch Sand",
+          "x": 568,
+          "y": 222,
+          "width": 148,
+          "height": 128,
+          "props": {
+            "fills": [
+              "#C9B199"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Name Sand",
+          "x": 568,
+          "y": 362,
+          "text": "Sand",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 15,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Hex Sand",
+          "x": 568,
+          "y": 386,
+          "text": "#C9B199",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 13,
+            "fontWeight": 600,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Contrast Sand",
+          "x": 568,
+          "y": 406,
+          "text": "9.40:1 w/ Ink",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 12,
+            "fontWeight": 400,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Swatch Milk",
+          "x": 736,
+          "y": 222,
+          "width": 148,
+          "height": 128,
+          "props": {
+            "fills": [
+              "#FBF6EE"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Name Milk",
+          "x": 736,
+          "y": 362,
+          "text": "Milk",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 15,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Hex Milk",
+          "x": 736,
+          "y": 386,
+          "text": "#FBF6EE",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 13,
+            "fontWeight": 600,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Contrast Milk",
+          "x": 736,
+          "y": 406,
+          "text": "17.47:1 w/ Espresso",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 12,
+            "fontWeight": 400,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Swatch Ink",
+          "x": 904,
+          "y": 222,
+          "width": 148,
+          "height": 128,
+          "props": {
+            "fills": [
+              "#160C05"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Name Ink",
+          "x": 904,
+          "y": 362,
+          "text": "Ink",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 15,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Hex Ink",
+          "x": 904,
+          "y": 386,
+          "text": "#160C05",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 13,
+            "fontWeight": 600,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Contrast Ink",
+          "x": 904,
+          "y": 406,
+          "text": "15.07:1 w/ Cream",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 12,
+            "fontWeight": 400,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Swatch Gold Focus",
+          "x": 1072,
+          "y": 222,
+          "width": 148,
+          "height": 128,
+          "props": {
+            "fills": [
+              "#E0A83C"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Name Gold Focus",
+          "x": 1072,
+          "y": 362,
+          "text": "Gold Focus",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 15,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Hex Gold Focus",
+          "x": 1072,
+          "y": 386,
+          "text": "#E0A83C",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 13,
+            "fontWeight": 600,
+            "fills": [
+              "#3A2414"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Swatch Contrast Gold Focus",
+          "x": 1072,
+          "y": 406,
+          "text": "Focus Indicator",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 12,
+            "fontWeight": 400,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Section Type",
+          "x": 64,
+          "y": 476,
+          "text": "Typography Scale",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 22,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Type H1",
+          "x": 64,
+          "y": 524,
+          "text": "Display / Playfair Display Bold, 72px Hero",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 50,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Type H2",
+          "x": 64,
+          "y": 602,
+          "text": "Section Title / Playfair Display Bold, 52px",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 36,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Type H3",
+          "x": 64,
+          "y": 660,
+          "text": "Card Title / Playfair Display Bold, 26px",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 26,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "text",
+          "name": "Type Body",
+          "x": 64,
+          "y": 710,
+          "text": "Body / Source Serif 4 Regular, 17px, line-height 1.62. Built for warm editorial reading across dark roast and latte cream surfaces.",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 17,
+            "fontWeight": 400,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 820
+        },
+        {
+          "type": "text",
+          "name": "Section Buttons",
+          "x": 64,
+          "y": 796,
+          "text": "Buttons & Sharp 0px Architectural Geometry",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 22,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left",
+            "opacity": 1.0
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Btn Primary",
+          "x": 64,
+          "y": 844,
+          "width": 210,
+          "height": 52,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Btn Primary Text",
+          "x": 64,
+          "y": 860,
+          "text": "Order Coffee \u2192",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 210
+        },
+        {
+          "type": "rectangle",
+          "name": "Btn Light",
+          "x": 294,
+          "y": 844,
+          "width": 210,
+          "height": 52,
+          "props": {
+            "fills": [
+              "#FBF6EE"
+            ],
+            "strokes": [
+              "#160C05"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Btn Light Text",
+          "x": 294,
+          "y": 860,
+          "text": "View Brew Guide",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 210
+        },
+        {
+          "type": "rectangle",
+          "name": "Btn Order Bar",
+          "x": 524,
+          "y": 844,
+          "width": 210,
+          "height": 52,
+          "props": {
+            "fills": [
+              "#C9B199"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Btn Order Bar Text",
+          "x": 524,
+          "y": 860,
+          "text": "Order Now",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "opacity": 1.0,
+            "textAutoResize": "height"
+          },
+          "width": 210
+        }
+      ]
+    }
+  },
+  {
+    "command": "page.select",
+    "params": {
+      "index": 0
+    }
+  }
+]
