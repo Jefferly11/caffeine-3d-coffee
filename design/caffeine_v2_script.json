@@ -1,0 +1,1253 @@
+[
+  {
+    "command": "page.add",
+    "params": {
+      "name": "Full Cafe v2 Modules"
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "name": "Caffeine Full Modules (1440)",
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 2280,
+      "props": {
+        "fills": [
+          "#1B0F06"
+        ]
+      },
+      "children": [
+        {
+          "type": "rectangle",
+          "name": "V2 Header",
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 120,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "V2 Title",
+          "x": 80,
+          "y": 34,
+          "text": "Caffeine v2: Full Coffee Shop Modules",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 42,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "text",
+          "name": "V2 Sub",
+          "x": 80,
+          "y": 86,
+          "text": "Fasilitas WFC, Google Maps, Jam Operasional Live, Galeri Ambience, Reservasi, Bulk Order, Promo & Loyalty Stamp.",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Best Seller Band",
+          "x": 0,
+          "y": 120,
+          "width": 1440,
+          "height": 340,
+          "props": {
+            "fills": [
+              "#D8AD83"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Best Title",
+          "x": 80,
+          "y": 152,
+          "text": "Highlight Best Seller (4 Menu Andalan)",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 34,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Best Cappuccino",
+          "x": 80,
+          "y": 214,
+          "width": 300,
+          "height": 212,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Best Img Cappuccino",
+          "x": 80,
+          "y": 214,
+          "width": 300,
+          "height": 120,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Kopi",
+          "x": 96,
+          "y": 346,
+          "text": "Kopi",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 12,
+            "fontWeight": 600,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "text",
+          "name": "Cappuccino",
+          "x": 96,
+          "y": 366,
+          "text": "Cappuccino",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 20,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "text",
+          "name": "Rp 34.000",
+          "x": 96,
+          "y": 396,
+          "text": "Rp 34.000",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Best Iced Caramel Latte",
+          "x": 404,
+          "y": 214,
+          "width": 300,
+          "height": 212,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Best Img Iced Caramel Latte",
+          "x": 404,
+          "y": 214,
+          "width": 300,
+          "height": 120,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Kopi",
+          "x": 420,
+          "y": 346,
+          "text": "Kopi",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 12,
+            "fontWeight": 600,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "text",
+          "name": "Iced Caramel Latte",
+          "x": 420,
+          "y": 366,
+          "text": "Iced Caramel Latte",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 20,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "text",
+          "name": "Rp 36.000",
+          "x": 420,
+          "y": 396,
+          "text": "Rp 36.000",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Best Ceremonial Matcha",
+          "x": 728,
+          "y": 214,
+          "width": 300,
+          "height": 212,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Best Img Ceremonial Matcha",
+          "x": 728,
+          "y": 214,
+          "width": 300,
+          "height": 120,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Non-Kopi",
+          "x": 744,
+          "y": 346,
+          "text": "Non-Kopi",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 12,
+            "fontWeight": 600,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "text",
+          "name": "Ceremonial Matcha",
+          "x": 744,
+          "y": 366,
+          "text": "Ceremonial Matcha",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 20,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "text",
+          "name": "Rp 38.000",
+          "x": 744,
+          "y": 396,
+          "text": "Rp 38.000",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Best Butter Croissant",
+          "x": 1052,
+          "y": 214,
+          "width": 300,
+          "height": 212,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Best Img Butter Croissant",
+          "x": 1052,
+          "y": 214,
+          "width": 300,
+          "height": 120,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Makanan",
+          "x": 1068,
+          "y": 346,
+          "text": "Makanan",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 12,
+            "fontWeight": 600,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "text",
+          "name": "Butter Croissant",
+          "x": 1068,
+          "y": 366,
+          "text": "Butter Croissant",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 20,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "text",
+          "name": "Rp 28.000",
+          "x": 1068,
+          "y": 396,
+          "text": "Rp 28.000",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Visit Band",
+          "x": 0,
+          "y": 460,
+          "width": 1440,
+          "height": 620,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Kunjungi Kedai & Fasilit",
+          "x": 80,
+          "y": 496,
+          "text": "Kunjungi Kedai & Fasilitas WFC",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 38,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Status Box",
+          "x": 1080,
+          "y": 494,
+          "width": 280,
+          "height": 64,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Buka Sekarang (Live WIB)",
+          "x": 1096,
+          "y": 514,
+          "text": "Buka Sekarang (Live WIB)",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 15,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "textAutoResize": "height"
+          },
+          "width": 248
+        },
+        {
+          "type": "rectangle",
+          "name": "Fac Wi-Fi Cepat",
+          "x": 80,
+          "y": 586,
+          "width": 426,
+          "height": 86,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Wi-Fi Cepat",
+          "x": 102,
+          "y": 616,
+          "text": "Wi-Fi Cepat",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 19,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Fac Stopkontak",
+          "x": 506,
+          "y": 586,
+          "width": 426,
+          "height": 86,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Stopkontak",
+          "x": 528,
+          "y": 616,
+          "text": "Stopkontak",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 19,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Fac Area Smoking & AC",
+          "x": 932,
+          "y": 586,
+          "width": 426,
+          "height": 86,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Area Smoking & AC",
+          "x": 954,
+          "y": 616,
+          "text": "Area Smoking & AC",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 19,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Fac Musala Bersih",
+          "x": 80,
+          "y": 672,
+          "width": 426,
+          "height": 86,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Musala Bersih",
+          "x": 102,
+          "y": 702,
+          "text": "Musala Bersih",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 19,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Fac Area Parkir",
+          "x": 506,
+          "y": 672,
+          "width": 426,
+          "height": 86,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Area Parkir",
+          "x": 528,
+          "y": 702,
+          "text": "Area Parkir",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 19,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Fac Ruang Meeting",
+          "x": 932,
+          "y": 672,
+          "width": 426,
+          "height": 86,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ],
+            "strokes": [
+              "#5C4330"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Ruang Meeting",
+          "x": 954,
+          "y": 702,
+          "text": "Ruang Meeting",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 19,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Maps Card",
+          "x": 80,
+          "y": 790,
+          "width": 780,
+          "height": 250,
+          "props": {
+            "fills": [
+              "#FBF6EE"
+            ],
+            "strokes": [
+              "#160C05"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Maps Embed Placeholder",
+          "x": 80,
+          "y": 790,
+          "width": 780,
+          "height": 192,
+          "props": {
+            "fills": [
+              "#C9B199"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Google Maps Embed + Navi",
+          "x": 80,
+          "y": 874,
+          "text": "Google Maps Embed + Navigasi",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 20,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "center",
+            "textAutoResize": "height"
+          },
+          "width": 780
+        },
+        {
+          "type": "text",
+          "name": "[ALAMAT LENGKAP KEDAI, K",
+          "x": 100,
+          "y": 998,
+          "text": "[ALAMAT LENGKAP KEDAI, KOTA]",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Open Maps CTA",
+          "x": 628,
+          "y": 992,
+          "width": 214,
+          "height": 38,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Buka di Google Maps \u2192",
+          "x": 628,
+          "y": 1002,
+          "text": "Buka di Google Maps \u2192",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 13,
+            "fontWeight": 600,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "center",
+            "textAutoResize": "height"
+          },
+          "width": 214
+        },
+        {
+          "type": "rectangle",
+          "name": "Hours Panel",
+          "x": 888,
+          "y": 790,
+          "width": 472,
+          "height": 250,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Jam Operasional Harian",
+          "x": 914,
+          "y": 816,
+          "text": "Jam Operasional Harian",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 22,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "text",
+          "name": "Senin - Kamis: 08:00 - 2",
+          "x": 914,
+          "y": 864,
+          "text": "Senin - Kamis: 08:00 - 22:00 WIB\nJumat: 08:00 - 23:00 WIB\nSabtu: 09:00 - 23:00 WIB\nMinggu: 09:00 - 22:00 WIB",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left",
+            "textAutoResize": "height"
+          },
+          "width": 416
+        },
+        {
+          "type": "rectangle",
+          "name": "Gallery Band",
+          "x": 0,
+          "y": 1080,
+          "width": 1440,
+          "height": 380,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Galeri Ambience (Indoor ",
+          "x": 80,
+          "y": 1114,
+          "text": "Galeri Ambience (Indoor / Outdoor / Bar + Lightbox)",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 36,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Gal Photo 1",
+          "x": 80,
+          "y": 1178,
+          "width": 520,
+          "height": 240,
+          "props": {
+            "fills": [
+              "#140A03"
+            ],
+            "strokes": [
+              "#786C5D"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Gal Photo 2",
+          "x": 620,
+          "y": 1178,
+          "width": 360,
+          "height": 240,
+          "props": {
+            "fills": [
+              "#140A03"
+            ],
+            "strokes": [
+              "#786C5D"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Gal Photo 3",
+          "x": 1000,
+          "y": 1178,
+          "width": 360,
+          "height": 240,
+          "props": {
+            "fills": [
+              "#140A03"
+            ],
+            "strokes": [
+              "#786C5D"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Booking Band",
+          "x": 0,
+          "y": 1460,
+          "width": 1440,
+          "height": 460,
+          "props": {
+            "fills": [
+              "#EFE2CB"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Reservasi Meja / Meeting",
+          "x": 80,
+          "y": 1496,
+          "text": "Reservasi Meja / Meeting & Bulk Order Literan",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 36,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Reservasi Card",
+          "x": 80,
+          "y": 1564,
+          "width": 620,
+          "height": 310,
+          "props": {
+            "fills": [
+              "#FBF6EE"
+            ],
+            "strokes": [
+              "#160C05"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Form Reservasi Meja & Ru",
+          "x": 110,
+          "y": 1592,
+          "text": "Form Reservasi Meja & Ruang Meeting",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 22,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "text",
+          "name": "Area: Indoor AC / Outdoo",
+          "x": 110,
+          "y": 1640,
+          "text": "Area: Indoor AC / Outdoor / Ruang Meeting\nTanggal, Jam (WIB), Jumlah Tamu, Nama, No. WA\nSimpan riwayat draft booking lokal.",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left",
+            "textAutoResize": "height"
+          },
+          "width": 560
+        },
+        {
+          "type": "rectangle",
+          "name": "Bulk Card",
+          "x": 740,
+          "y": 1564,
+          "width": 620,
+          "height": 310,
+          "props": {
+            "fills": [
+              "#FBF6EE"
+            ],
+            "strokes": [
+              "#160C05"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Kalkulator Bulk Order & ",
+          "x": 770,
+          "y": 1592,
+          "text": "Kalkulator Bulk Order & Katering",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 22,
+            "fontWeight": 700,
+            "fills": [
+              "#160C05"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "text",
+          "name": "Paket: Literan 1L / Part",
+          "x": 770,
+          "y": 1640,
+          "text": "Paket: Literan 1L / Party Box 2L / Event Barista\nPilihan susu (Fresh / Oat / Soy), estimasi harga otomatis.",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "fills": [
+              "#4E3320"
+            ],
+            "textAlign": "left",
+            "textAutoResize": "height"
+          },
+          "width": 560
+        },
+        {
+          "type": "rectangle",
+          "name": "Promo Band",
+          "x": 0,
+          "y": 1920,
+          "width": 1440,
+          "height": 360,
+          "props": {
+            "fills": [
+              "#1B0F06"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "Promo, Delivery & Kartu ",
+          "x": 80,
+          "y": 1956,
+          "text": "Promo, Delivery & Kartu Stamp Digital",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 34,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Promo Card",
+          "x": 80,
+          "y": 2020,
+          "width": 740,
+          "height": 120,
+          "props": {
+            "fills": [
+              "#140A03"
+            ],
+            "strokes": [
+              "#786C5D"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Bundle Pagi & Paket Lite",
+          "x": 108,
+          "y": 2056,
+          "text": "Bundle Pagi & Paket Literan + GoFood / GrabFood / ShopeeFood",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 20,
+            "fontWeight": 700,
+            "fills": [
+              "#FBF6EE"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Loyalty Card",
+          "x": 850,
+          "y": 2020,
+          "width": 510,
+          "height": 210,
+          "props": {
+            "fills": [
+              "#140A03"
+            ],
+            "strokes": [
+              "#D8AD83"
+            ],
+            "strokeWeight": 1
+          }
+        },
+        {
+          "type": "text",
+          "name": "Kartu Stamp Digital (0/8",
+          "x": 880,
+          "y": 2048,
+          "text": "Kartu Stamp Digital (0/8)",
+          "props": {
+            "fontFamily": "Playfair Display",
+            "fontSize": 22,
+            "fontWeight": 700,
+            "fills": [
+              "#D8AD83"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "text",
+          "name": "Bertambah otomatis dari ",
+          "x": 880,
+          "y": 2092,
+          "text": "Bertambah otomatis dari demo order pick-up.",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "fills": [
+              "#DACBB7"
+            ],
+            "textAlign": "left"
+          }
+        },
+        {
+          "type": "rectangle",
+          "name": "Floating WA",
+          "x": 1140,
+          "y": 2220,
+          "width": 220,
+          "height": 44,
+          "props": {
+            "fills": [
+              "#140A03"
+            ],
+            "strokes": [
+              "#D8AD83"
+            ],
+            "strokeWeight": 1.5
+          }
+        },
+        {
+          "type": "text",
+          "name": "WhatsApp Cepat",
+          "x": 1140,
+          "y": 2232,
+          "text": "WhatsApp Cepat",
+          "props": {
+            "fontFamily": "Source Serif 4",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "fills": [
+              "#EFE2CB"
+            ],
+            "textAlign": "center",
+            "textAutoResize": "height"
+          },
+          "width": 220
+        }
+      ]
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\drink-cappuccino.jpg",
+      "x": 80,
+      "y": 214,
+      "width": 300,
+      "height": 120,
+      "mode": "fill",
+      "name": "Best Cappuccino Img"
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\drink-icedlatte.jpg",
+      "x": 404,
+      "y": 214,
+      "width": 300,
+      "height": 120,
+      "mode": "fill",
+      "name": "Best Iced Latte Img"
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\drink-matcha.jpg",
+      "x": 728,
+      "y": 214,
+      "width": 300,
+      "height": 120,
+      "mode": "fill",
+      "name": "Best Matcha Img"
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\food-croissant.jpg",
+      "x": 1052,
+      "y": 214,
+      "width": 300,
+      "height": 120,
+      "mode": "fill",
+      "name": "Best Croissant Img"
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\ambience-bar.jpg",
+      "x": 80,
+      "y": 1178,
+      "width": 520,
+      "height": 240,
+      "mode": "fill",
+      "name": "Ambience Bar Img"
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\ambience-indoor.jpg",
+      "x": 620,
+      "y": 1178,
+      "width": 360,
+      "height": 240,
+      "mode": "fill",
+      "name": "Ambience Indoor Img"
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "C:\\Users\\ASUS\\.gemini\\antigravity\\scratch\\caffeine-3d-coffee\\public\\images\\ambience-outdoor.jpg",
+      "x": 1000,
+      "y": 1178,
+      "width": 360,
+      "height": 240,
+      "mode": "fill",
+      "name": "Ambience Outdoor Img"
+    }
+  }
+]

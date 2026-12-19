@@ -148,3 +148,100 @@ export function FacebookGlyph(props: IconProps) {
     </svg>
   );
 }
+
+export function WifiIcon(props: IconProps) {
+  return (
+    <svg {...baseProps} {...props}>
+      <path d="M5 12.5a10 10 0 0 1 14 0" />
+      <path d="M8.5 16a5.5 5.5 0 0 1 7 0" />
+      <path d="M2 9a15 15 0 0 1 20 0" />
+      <circle cx="12" cy="19" r="1" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+export function OutletIcon(props: IconProps) {
+  return (
+    <svg {...baseProps} {...props}>
+      <rect x="5" y="5" width="14" height="14" rx="2" />
+      <path d="M9.5 10v2.5M14.5 10v2.5" />
+      <path d="M12 15.5a1 1 0 1 0 0-.01" />
+    </svg>
+  );
+}
+
+export function WindIcon(props: IconProps) {
+  return (
+    <svg {...baseProps} {...props}>
+      <path d="M3 10h11a2.5 2.5 0 1 0-2.5-2.5" />
+      <path d="M3 14h15a2.5 2.5 0 1 1-2.5 2.5" />
+      <path d="M3 18h7" />
+    </svg>
+  );
+}
+
+export function MusalaIcon(props: IconProps) {
+  return (
+    <svg {...baseProps} {...props}>
+      <path d="M4 20h16" />
+      <path d="M6 20v-7a6 6 0 0 1 12 0v7" />
+      <path d="M12 3v4" />
+      <path d="M10 14h4v6h-4z" />
+    </svg>
+  );
+}
+
+export function ParkingIcon(props: IconProps) {
+  return (
+    <svg {...baseProps} {...props}>
+      <rect x="4" y="4" width="16" height="16" rx="2" />
+      <path d="M9.5 16V8h3.5a2.5 2.5 0 0 1 0 5H9.5" />
+    </svg>
+  );
+}
+
+export function MeetingIcon(props: IconProps) {
+  return (
+    <svg {...baseProps} {...props}>
+      <rect x="3" y="10" width="18" height="4" />
+      <path d="M6 14v5M18 14v5" />
+      <circle cx="8" cy="6.5" r="1.8" />
+      <circle cx="16" cy="6.5" r="1.8" />
+    </svg>
+  );
+}
+
+export function MapPinIcon(props: IconProps) {
+  return (
+    <svg {...baseProps} {...props}>
+      <path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z" />
+      <circle cx="12" cy="10" r="2.5" />
+    </svg>
+  );
+}
+
+export function ClockIcon(props: IconProps) {
+  return (
+    <svg {...baseProps} {...props}>
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="M12 7.5V12l3 2" />
+    </svg>
+  );
+}
+
+export function WhatsAppIcon(props: IconProps) {
+  return (
+    <svg {...baseProps} width={22} height={22} strokeWidth={1.8} {...props}>
+      <path d="M4.5 19.5l1.3-4.2A7.8 7.8 0 1 1 12 19.8a7.7 7.7 0 0 1-3.6-.9l-3.9.6z" />
+      <path d="M9.2 9.5c.3 1.7 2.1 3.7 4 4.4l1.1-1c.3-.2.7-.2 1 0l1 .6" />
+    </svg>
+  );
+}
+
+export function TikTokGlyph(props: IconProps) {
+  return (
+    <svg width={15} height={15} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
+      <path d="M14.5 3h2.8a4.6 4.6 0 0 0 3.7 3.7v2.8a7.2 7.2 0 0 1-3.7-1.1v6.9a5.8 5.8 0 1 1-5-5.7v2.9a2.9 2.9 0 1 0 2.2 2.8V3z" />
+    </svg>
+  );
+}

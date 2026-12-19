@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { formatIDR } from '../data/cafeConfig';
 import { MENU_ITEMS, ROAST_NOTES, type MenuItem } from '../data/coffeeData';
 import { CloseIcon, SearchIcon } from './Icons';
 
@@ -35,8 +36,9 @@ export function SearchModal({ open, onClose, onSelectDrink }: SearchModalProps) 
     return MENU_ITEMS.filter(
       (item) =>
         item.name.toLowerCase().includes(normalized) ||
+        item.group.toLowerCase().includes(normalized) ||
+        item.subLabel.toLowerCase().includes(normalized) ||
         item.origin.toLowerCase().includes(normalized) ||
-        item.category.toLowerCase().includes(normalized) ||
         item.tastingNotes.toLowerCase().includes(normalized)
     );
   }, [normalized]);
@@ -66,12 +68,12 @@ export function SearchModal({ open, onClose, onSelectDrink }: SearchModalProps) 
       <div className="modal-panel search-modal-panel">
         <div className="search-modal-header">
           <h2 id="search-modal-title" className="modal-title-sm">
-            Search Menu &amp; Origins
+            Cari Menu &amp; Asal Kopi
           </h2>
           <button
             type="button"
             className="modal-close-btn"
-            aria-label="Close search"
+            aria-label="Tutup pencarian"
             onClick={onClose}
           >
             <CloseIcon width={20} height={20} />
@@ -79,7 +81,7 @@ export function SearchModal({ open, onClose, onSelectDrink }: SearchModalProps) 
         </div>
 
         <label htmlFor="menu-search-input" className="sr-only">
-          Filter drinks by name, origin, or tasting note
+          Cari kopi, non-kopi, makanan, atau origin
         </label>
         <div className="search-input-wrap">
           <SearchIcon width={18} height={18} />
@@ -87,7 +89,7 @@ export function SearchModal({ open, onClose, onSelectDrink }: SearchModalProps) 
             ref={inputRef}
             id="menu-search-input"
             type="search"
-            placeholder="Try espresso, oat, Guatemala, iced..."
+            placeholder="Coba matcha, croissant, oat, Gayo, espresso..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
@@ -97,11 +99,11 @@ export function SearchModal({ open, onClose, onSelectDrink }: SearchModalProps) 
           {matchingDrinks.length === 0 && matchingOrigins.length === 0 ? (
             <div className="search-empty">
               <p>
-                No menu items match &ldquo;{query.trim()}&rdquo;. Clear the search or try searching
-                for Cappuccino, Espresso, or Iced Latte.
+                Tidak ada menu yang cocok dengan &ldquo;{query.trim()}&rdquo;. Coba kata kunci
+                seperti kopi, matcha, atau croissant.
               </p>
               <button type="button" className="btn-outline-dark" onClick={() => setQuery('')}>
-                Reset Search
+                Reset Pencarian
               </button>
             </div>
           ) : (
@@ -122,10 +124,10 @@ export function SearchModal({ open, onClose, onSelectDrink }: SearchModalProps) 
                         <span className="search-result-text">
                           <strong>{item.name}</strong>
                           <small>
-                            {item.origin} · {item.tastingNotes}
+                            {item.group} · {item.tastingNotes}
                           </small>
                         </span>
-                        <span className="search-result-price">${item.price.toFixed(2)}</span>
+                        <span className="search-result-price">{formatIDR(item.price)}</span>
                       </button>
                     </li>
                   ))}
@@ -134,11 +136,11 @@ export function SearchModal({ open, onClose, onSelectDrink }: SearchModalProps) 
 
               {matchingOrigins.length > 0 && (
                 <div className="search-origins">
-                  <p className="search-subhead">Matching origins</p>
+                  <p className="search-subhead">Asal biji kopi</p>
                   {matchingOrigins.map((origin) => (
                     <a
                       key={origin.id}
-                      href="#roast-notes"
+                      href="#ulasan"
                       className="origin-hit"
                       onClick={onClose}
                     >
