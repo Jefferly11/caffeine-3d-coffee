@@ -232,9 +232,24 @@ select:disabled {
    Header & Framed Editorial Navbar
    ========================================================= */
 .site-header {
-  position: relative;
-  z-index: 40;
-  padding-top: 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 80;
+  padding-top: 1.25rem;
+  transition: padding-top 200ms ease, background-color 200ms ease, border-color 200ms ease;
+}
+
+.site-header.is-scrolled {
+  padding-top: 0;
+  background-color: rgba(20, 10, 3, 0.96);
+  border-bottom: 1px solid var(--hairline-light);
+}
+
+.site-header.is-scrolled .nav-frame {
+  border-color: transparent;
+  background-color: transparent;
+  min-height: 58px;
+  padding-inline: 0;
 }
 
 .nav-frame {
@@ -245,7 +260,8 @@ select:disabled {
   min-height: 62px;
   padding: 0 1.75rem;
   border: 1px solid var(--hairline-light);
-  background-color: rgba(27, 15, 6, 0.72);
+  background-color: rgba(27, 15, 6, 0.86);
+  transition: min-height 200ms ease, padding 200ms ease, border-color 200ms ease;
 }
 
 .brand-mark {
@@ -291,11 +307,13 @@ select:disabled {
 }
 
 .nav-links a:hover,
-.nav-links a:focus-visible {
+.nav-links a:focus-visible,
+.nav-links a.is-current {
   color: var(--milk);
 }
 
-.nav-links a:hover::after {
+.nav-links a:hover::after,
+.nav-links a.is-current::after {
   transform: scaleX(1);
 }
 
@@ -391,8 +409,13 @@ select:disabled {
 
 .hero-section {
   position: relative;
-  overflow: clip;
+  overflow-x: clip;
   padding-bottom: clamp(3rem, 5.5vw, 5rem);
+}
+
+section[id],
+footer[id] {
+  scroll-margin-top: 84px;
 }
 
 .hero-grid {
@@ -3251,6 +3274,168 @@ select:disabled {
     width: 52px;
     height: 52px;
     padding: 0;
+    justify-content: center;
+  }
+}
+
+/* =========================================================
+   Principal Design Director Polish Pass (v2.1)
+   ========================================================= */
+.hero-3d-summary-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(239, 226, 203, 0.16);
+}
+
+.hero-3d-summary-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.hero-3d-summary-text strong {
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  color: var(--milk);
+}
+
+.hero-3d-summary-text span {
+  font-size: 0.84rem;
+  color: var(--milk-muted);
+}
+
+.hero-3d-summary-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.studio-3d-drawer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid rgba(239, 226, 203, 0.22);
+}
+
+.studio-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+}
+
+/* Numbered Best Seller Rank & Menu Best Seller Tag */
+.best-card {
+  transition: transform 200ms ease, border-color 180ms ease;
+}
+
+.best-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--ink);
+}
+
+.best-card-img {
+  position: relative;
+}
+
+.best-rank {
+  position: absolute;
+  top: 0.65rem;
+  left: 0.65rem;
+  z-index: 2;
+  padding: 0.18rem 0.5rem;
+  background-color: var(--espresso);
+  color: var(--caramel);
+  border: 1px solid var(--caramel);
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.card-best-tag {
+  position: absolute;
+  top: 1.9rem;
+  left: 1.9rem;
+  z-index: 3;
+  padding: 0.22rem 0.6rem;
+  background-color: var(--espresso);
+  color: var(--caramel);
+  border: 1px solid var(--caramel);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+/* Subtle tactile hover feedback on facility cells & promo cards */
+.facility-cell {
+  transition: background-color 180ms ease;
+}
+
+.facility-cell:hover {
+  background-color: var(--cream-shade);
+}
+
+.promo-card {
+  transition: border-color 180ms ease;
+}
+
+.promo-card:hover {
+  border-color: var(--caramel);
+}
+
+/* Crisp subtle modal / drawer entrance */
+@keyframes panelIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modal-panel,
+.wa-popover,
+.toast-banner {
+  animation: panelIn 180ms ease-out;
+}
+
+/* Ensure zero collision between toast and floating WhatsApp FAB */
+@media (max-width: 780px) {
+  .toast-banner {
+    bottom: 5.35rem;
+  }
+
+  .footer-bottom {
+    padding-bottom: 5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-header.is-scrolled .nav-frame {
+    padding-inline: 0.25rem;
+  }
+
+  .hero-3d-summary-bar {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .hero-3d-summary-actions {
+    justify-content: center;
+  }
+
+  .studio-row {
     justify-content: center;
   }
 }

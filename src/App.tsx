@@ -111,6 +111,8 @@ export function App() {
   const [reviewIndex, setReviewIndex] = useState(0);
   const [roastIndex, setRoastIndex] = useState(0);
   const [scrollProgress, setScrollProgress] = useState(0);
+  const [headerScrolled, setHeaderScrolled] = useState(false);
+  const [activeNavId, setActiveNavId] = useState('home');
 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -159,6 +161,7 @@ export function App() {
     const onScroll = () => {
       const doc = document.documentElement;
       const max = doc.scrollHeight - window.innerHeight;
+      setHeaderScrolled(window.scrollY > 36);
       if (max <= 0) {
         setScrollProgress(0);
         return;
@@ -169,6 +172,36 @@ export function App() {
     onScroll();
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
+
+  useEffect(() => {
+    const sectionIds = ['home', 'menu', 'lokasi', 'galeri', 'reservasi', 'promo'];
+    const elements = sectionIds
+      .map((id) => document.getElementById(id))
+      .filter((el): el is HTMLElement => el !== null);
+    if (elements.length === 0) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+        if (visible[0]?.target.id) {
+          setActiveNavId(visible[0].target.id);
+        }
+      },
+      { rootMargin: '-25% 0px -55% 0px', threshold: [0.1, 0.35] }
+    );
+    elements.forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    const hasModal = Boolean(selectedDrink || cartOpen || searchOpen || storyOpen);
+    document.body.style.overflow = hasModal ? 'hidden' : '';
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [selectedDrink, cartOpen, searchOpen, storyOpen]);
 
   useEffect(() => {
     if (!toast) return;
@@ -339,7 +372,7 @@ export function App() {
       </a>
 
       <div className="band-espresso hero-section" id="home">
-        <header className="site-header">
+        <header className={`site-header ${headerScrolled ? 'is-scrolled' : ''}`}>
           <div className="container">
             <div className="nav-frame">
               <a href="#home" className="brand-mark">
@@ -349,19 +382,49 @@ export function App() {
               <nav aria-label="Navigasi utama">
                 <ul className="nav-links">
                   <li>
-                    <a href="#menu">Menu</a>
+                    <a
+                      href="#menu"
+                      className={activeNavId === 'menu' ? 'is-current' : ''}
+                      aria-current={activeNavId === 'menu' ? 'location' : undefined}
+                    >
+                      Menu
+                    </a>
                   </li>
                   <li>
-                    <a href="#lokasi">Lokasi &amp; Fasilitas</a>
+                    <a
+                      href="#lokasi"
+                      className={activeNavId === 'lokasi' ? 'is-current' : ''}
+                      aria-current={activeNavId === 'lokasi' ? 'location' : undefined}
+                    >
+                      Lokasi &amp; Fasilitas
+                    </a>
                   </li>
                   <li>
-                    <a href="#galeri">Galeri</a>
+                    <a
+                      href="#galeri"
+                      className={activeNavId === 'galeri' ? 'is-current' : ''}
+                      aria-current={activeNavId === 'galeri' ? 'location' : undefined}
+                    >
+                      Galeri
+                    </a>
                   </li>
                   <li>
-                    <a href="#reservasi">Reservasi</a>
+                    <a
+                      href="#reservasi"
+                      className={activeNavId === 'reservasi' ? 'is-current' : ''}
+                      aria-current={activeNavId === 'reservasi' ? 'location' : undefined}
+                    >
+                      Reservasi
+                    </a>
                   </li>
                   <li>
-                    <a href="#promo">Promo</a>
+                    <a
+                      href="#promo"
+                      className={activeNavId === 'promo' ? 'is-current' : ''}
+                      aria-current={activeNavId === 'promo' ? 'location' : undefined}
+                    >
+                      Promo
+                    </a>
                   </li>
                 </ul>
               </nav>
@@ -530,7 +593,7 @@ export function App() {
               </div>
 
               <div className="best-grid">
-                {BEST_SELLER_ITEMS.map((item) => (
+                {BEST_SELLER_ITEMS.map((item, idx) => (
                   <article key={item.id} className="best-card">
                     <button
                       type="button"
@@ -538,6 +601,9 @@ export function App() {
                       aria-label={`Kustomisasi ${item.name}`}
                       onClick={() => setSelectedDrink(item)}
                     >
+                      <span className="best-rank" aria-hidden="true">
+                        0{idx + 1}
+                      </span>
                       <img src={item.image} alt={item.name} width={480} height={480} loading="lazy" />
                     </button>
                     <div className="best-card-info">
@@ -545,13 +611,23 @@ export function App() {
                       <h3>{item.name}</h3>
                       <p>{formatIDR(item.price)}</p>
                     </div>
-                    <button
-                      type="button"
-                      className="product-order-bar"
-                      onClick={() => setSelectedDrink(item)}
-                    >
-                      Pilih &amp; Kustomisasi
-                    </button>
+                    <div className="product-action-split">
+                      <button
+                        type="button"
+                        className="product-order-bar"
+                        onClick={() => setSelectedDrink(item)}
+                      >
+                        Kustomisasi
+                      </button>
+                      <button
+                        type="button"
+                        className="product-quick-add"
+                        aria-label={`Tambah cepat ${item.name} ke bag`}
+                        onClick={() => handleQuickAdd(item)}
+                      >
+                        + Bag
+                      </button>
+                    </div>
                   </article>
                 ))}
               </div>
@@ -702,6 +778,9 @@ export function App() {
                     return (
                       <article key={item.id} className="product-card">
                         <div className="product-card-top">
+                          {item.bestSeller && (
+                            <span className="card-best-tag">Best Seller</span>
+                          )}
                           <button
                             type="button"
                             className={`card-fav-btn ${isSaved ? 'is-saved' : ''}`}

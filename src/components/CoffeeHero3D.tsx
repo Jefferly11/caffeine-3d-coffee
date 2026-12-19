@@ -84,16 +84,16 @@ class CanvasErrorBoundary extends Component<
 
 function StaticCupFallback({ drinkLabel }: { drinkLabel: string }) {
   return (
-    <div className="hero-3d-fallback" role="img" aria-label={`${drinkLabel} studio photograph preview`}>
+    <div className="hero-3d-fallback" role="img" aria-label={`Pratinjau foto ${drinkLabel}`}>
       <img
         src="./images/drink-cappuccino.jpg"
-        alt={`${drinkLabel} coffee cup`}
+        alt={`Cangkir kopi ${drinkLabel}`}
         width={480}
         height={480}
         fetchPriority="high"
       />
       <p className="hero-3d-fallback-note">
-        Interactive 3D view is unavailable on this browser. Showing studio photo instead.
+        Tampilan 3D tidak tersedia di browser ini. Menampilkan foto studio.
       </p>
     </div>
   );
@@ -110,6 +110,7 @@ export function CoffeeHero3D({
   const [isInteracting, setIsInteracting] = useState(false);
   const [motionPaused, setMotionPaused] = useState(false);
   const [prefersReduced, setPrefersReduced] = useState(false);
+  const [studioExpanded, setStudioExpanded] = useState(false);
 
   const [latteArt, setLatteArt] = useState<LatteArtId>('tulip');
   const [showSleeve, setShowSleeve] = useState(false);
@@ -138,27 +139,11 @@ export function CoffeeHero3D({
   };
 
   return (
-    <div className="hero-3d-shell" aria-label="Interactive 3D coffee cup studio">
-      {/* Stacked watermark text behind the 3D cup echoing the Dribbble reference */}
+    <div className="hero-3d-shell" aria-label="Studio gelas kopi 3D interaktif">
       <div className="hero-watermark" aria-hidden="true">
         <span>Caffeine</span>
         <span>Caffeine</span>
         <span>Caffeine</span>
-      </div>
-
-      {/* Camera preset bar floating cleanly along the top edge of the stage */}
-      <div className="hero-cam-bar" role="group" aria-label="3D camera angle presets">
-        {CAMERA_PRESETS.map((preset) => (
-          <button
-            key={preset.id}
-            type="button"
-            className={`cam-chip ${activeCameraPreset === preset.id ? 'is-active' : ''}`}
-            aria-pressed={activeCameraPreset === preset.id}
-            onClick={() => handleSelectCamera(preset.id)}
-          >
-            {preset.label}
-          </button>
-        ))}
       </div>
 
       <div className="hero-canvas-stage">
@@ -182,7 +167,6 @@ export function CoffeeHero3D({
                 });
               }}
             >
-              {/* Dual lighting mood: moody Espresso Bar vs bright Morning Window */}
               <ambientLight
                 intensity={isMorning ? 0.72 : 0.48}
                 color={isMorning ? '#FFF8EE' : '#F7E8D2'}
@@ -205,7 +189,6 @@ export function CoffeeHero3D({
                 color={isMorning ? '#FFFFFF' : '#F5D3A3'}
               />
 
-              {/* Offline procedural HDR environment using Lightformers (zero network dependency) */}
               <Environment resolution={256} frames={1}>
                 <Lightformer
                   form="rect"
@@ -279,9 +262,9 @@ export function CoffeeHero3D({
         )}
       </div>
 
-      {/* Studio Customizer Panel */}
+      {/* Clean, focused 3D Dock: 4 drink switches + primary action + collapsible Studio Options */}
       <div className="hero-3d-controls">
-        <div className="hero-3d-control-row" role="group" aria-label="Select 3D coffee drink">
+        <div className="hero-3d-control-row" role="group" aria-label="Pilih model minuman 3D">
           {CUP_DRINKS.map((drink) => {
             const active = drink.id === drinkId;
             return (
@@ -298,110 +281,147 @@ export function CoffeeHero3D({
           })}
         </div>
 
-        <div className="hero-3d-meta-row">
-          <div className="finish-swatches" role="group" aria-label="Select ceramic cup finish">
-            <span className="finish-label">Glaze:</span>
-            {CUP_FINISHES.map((finish) => {
-              const active = finish.id === finishId;
-              return (
-                <button
-                  key={finish.id}
-                  type="button"
-                  className={`finish-swatch ${active ? 'is-active' : ''}`}
-                  aria-label={finish.label}
-                  aria-pressed={active}
-                  title={finish.label}
-                  onClick={() => onSelectFinish(finish.id)}
-                  disabled={activeDrink.isIced}
-                >
-                  <span style={{ backgroundColor: finish.swatch }} />
-                </button>
-              );
-            })}
+        <div className="hero-3d-summary-bar">
+          <div className="hero-3d-summary-text">
+            <strong>{activeDrink.label}</strong>
+            <span>{activeDrink.roastNote}. Geser untuk putar 360°.</span>
           </div>
 
-          <div className="studio-toggles">
+          <div className="hero-3d-summary-actions">
             <button
               type="button"
-              className={`studio-chip ${showSleeve ? 'is-on' : ''}`}
-              aria-pressed={showSleeve}
-              onClick={() => setShowSleeve((v) => !v)}
-              disabled={drinkId === 'espresso'}
-              title={drinkId === 'espresso' ? 'Sleeve fits full-size cups' : 'Toggle kraft cup sleeve'}
+              className={`studio-chip ${studioExpanded ? 'is-on' : ''}`}
+              aria-expanded={studioExpanded}
+              aria-controls="studio-3d-drawer"
+              onClick={() => setStudioExpanded((v) => !v)}
             >
-              Sleeve
+              {studioExpanded ? 'Tutup Studio' : 'Atur 3D'}
             </button>
             <button
               type="button"
-              className={`studio-chip ${showBeans ? 'is-on' : ''}`}
-              aria-pressed={showBeans}
-              onClick={() => setShowBeans((v) => !v)}
+              className="btn-milk studio-order-btn"
+              onClick={() => onOrderCup(drinkId)}
             >
-              Beans
-            </button>
-            <button
-              type="button"
-              className="motion-toggle-btn"
-              aria-label={reduceMotion ? 'Resume 3D cup rotation' : 'Pause 3D cup rotation'}
-              aria-pressed={reduceMotion}
-              onClick={() => setMotionPaused((prev) => !prev)}
-              disabled={prefersReduced}
-            >
-              {reduceMotion ? <PlayIcon width={13} height={13} /> : <PauseIcon width={13} height={13} />}
-              <span>{reduceMotion ? 'Paused' : 'Pause'}</span>
+              Pesan {activeDrink.label}
             </button>
           </div>
         </div>
 
-        {/* Extra customization row: Latte Art pattern + Studio lighting mood */}
-        <div className="hero-3d-extra-row">
-          {drinkId === 'cappuccino' ? (
-            <div className="inline-group" role="group" aria-label="Select latte art pattern">
-              <span className="finish-label">Art:</span>
-              {LATTE_ART_OPTIONS.map((art) => (
-                <button
-                  key={art.id}
-                  type="button"
-                  className={`studio-chip ${latteArt === art.id ? 'is-on' : ''}`}
-                  aria-pressed={latteArt === art.id}
-                  onClick={() => {
-                    setLatteArt(art.id);
-                    handleSelectCamera('top');
-                  }}
-                >
-                  {art.label}
-                </button>
-              ))}
+        {studioExpanded && (
+          <div id="studio-3d-drawer" className="studio-3d-drawer">
+            <div className="studio-row">
+              <span className="finish-label">Sudut:</span>
+              <div className="inline-group" role="group" aria-label="Preset sudut kamera 3D">
+                {CAMERA_PRESETS.map((preset) => (
+                  <button
+                    key={preset.id}
+                    type="button"
+                    className={`studio-chip ${activeCameraPreset === preset.id ? 'is-on' : ''}`}
+                    aria-pressed={activeCameraPreset === preset.id}
+                    onClick={() => handleSelectCamera(preset.id)}
+                  >
+                    {preset.label}
+                  </button>
+                ))}
+              </div>
             </div>
-          ) : (
-            <span className="hero-3d-caption">{activeDrink.roastNote}</span>
-          )}
 
-          <div className="inline-group" role="group" aria-label="Select studio lighting mood">
-            {LIGHTING_MOODS.map((mood) => (
-              <button
-                key={mood.id}
-                type="button"
-                className={`studio-chip ${lightingMood === mood.id ? 'is-on' : ''}`}
-                aria-pressed={lightingMood === mood.id}
-                onClick={() => setLightingMood(mood.id)}
-              >
-                {mood.label}
-              </button>
-            ))}
+            <div className="studio-row">
+              <span className="finish-label">Glaze:</span>
+              <div className="finish-swatches" role="group" aria-label="Pilih warna keramik">
+                {CUP_FINISHES.map((finish) => {
+                  const active = finish.id === finishId;
+                  return (
+                    <button
+                      key={finish.id}
+                      type="button"
+                      className={`finish-swatch ${active ? 'is-active' : ''}`}
+                      aria-label={finish.label}
+                      aria-pressed={active}
+                      title={finish.label}
+                      onClick={() => onSelectFinish(finish.id)}
+                      disabled={activeDrink.isIced}
+                    >
+                      <span style={{ backgroundColor: finish.swatch }} />
+                    </button>
+                  );
+                })}
+              </div>
+
+              <div className="inline-group">
+                <button
+                  type="button"
+                  className={`studio-chip ${showSleeve ? 'is-on' : ''}`}
+                  aria-pressed={showSleeve}
+                  onClick={() => setShowSleeve((v) => !v)}
+                  disabled={drinkId === 'espresso'}
+                >
+                  Sleeve
+                </button>
+                <button
+                  type="button"
+                  className={`studio-chip ${showBeans ? 'is-on' : ''}`}
+                  aria-pressed={showBeans}
+                  onClick={() => setShowBeans((v) => !v)}
+                >
+                  Biji Kopi
+                </button>
+                <button
+                  type="button"
+                  className="motion-toggle-btn"
+                  aria-label={reduceMotion ? 'Lanjutkan rotasi 3D' : 'Jeda rotasi 3D'}
+                  aria-pressed={reduceMotion}
+                  onClick={() => setMotionPaused((prev) => !prev)}
+                  disabled={prefersReduced}
+                >
+                  {reduceMotion ? (
+                    <PlayIcon width={12} height={12} />
+                  ) : (
+                    <PauseIcon width={12} height={12} />
+                  )}
+                  <span>{reduceMotion ? 'Paused' : 'Pause'}</span>
+                </button>
+              </div>
+            </div>
+
+            <div className="studio-row">
+              {drinkId === 'cappuccino' && (
+                <div className="inline-group" role="group" aria-label="Pilih pola latte art">
+                  <span className="finish-label">Latte Art:</span>
+                  {LATTE_ART_OPTIONS.map((art) => (
+                    <button
+                      key={art.id}
+                      type="button"
+                      className={`studio-chip ${latteArt === art.id ? 'is-on' : ''}`}
+                      aria-pressed={latteArt === art.id}
+                      onClick={() => {
+                        setLatteArt(art.id);
+                        handleSelectCamera('top');
+                      }}
+                    >
+                      {art.label}
+                    </button>
+                  ))}
+                </div>
+              )}
+
+              <div className="inline-group" role="group" aria-label="Pilih pencahayaan studio">
+                <span className="finish-label">Cahaya:</span>
+                {LIGHTING_MOODS.map((mood) => (
+                  <button
+                    key={mood.id}
+                    type="button"
+                    className={`studio-chip ${lightingMood === mood.id ? 'is-on' : ''}`}
+                    aria-pressed={lightingMood === mood.id}
+                    onClick={() => setLightingMood(mood.id)}
+                  >
+                    {mood.label}
+                  </button>
+                ))}
+              </div>
+            </div>
           </div>
-        </div>
-
-        <div className="hero-3d-order-row">
-          <p className="hero-3d-caption">Drag to orbit 360°, scroll to zoom.</p>
-          <button
-            type="button"
-            className="btn-milk studio-order-btn"
-            onClick={() => onOrderCup(drinkId)}
-          >
-            Customize {activeDrink.label}
-          </button>
-        </div>
+        )}
       </div>
     </div>
   );
